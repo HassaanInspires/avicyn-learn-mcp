@@ -1,7 +1,11 @@
 # Proposed dependency roadmap — not approved
 Draft 0.1 | 2026-12-16
 
-## Foundation first
+## Current opening path (revision 0.3)
+
+See [Start Here](../start-here/README.md) for the current Steps 00–06. Step 00 is welcome; 01 computers/software; 02 data/automation; 03 AI; 04 agents/workers; 05 software connections/MCP; 06 technology-stack preview. Detailed digital/web literacy, actual tool setup and programming follow. The numbering after Step 06 remains open. The table below preserves the earlier dependency proposal; its numbers are historical, not current student step numbers.
+
+## Earlier foundation dependency proposal
 | Step (proposed) | Learning cluster | Evidence of readiness |
 |---|---|---|
 | 000 | Welcome, AI field, opportunities, limitations, learning method, terminology | Explain a real need and distinguish chatbot, agent, API and MCP at a high level |
