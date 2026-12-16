@@ -7,6 +7,7 @@ Draft 0.1. These are introductory course definitions in plain English, not quota
 | Solution | An approach that addresses a problem | A reliable stock lookup | 000.01 |
 | Software | Programs and associated instructions/data used by a computer | Calculator app; not the phone hardware | 000.01 |
 | Evidence | Information that supports or challenges a claim | Known inputs and independently checked output | 000.01 |
+| Hardware | Physical equipment used by a computing system | Phone, keyboard or screen | 000.02 |
 | Data | Information represented for recording or processing | Item name, quantity, price | 000.02 |
 | Input | What is supplied to a system | Quantity 2 | 000.02 |
 | Processing | What the system does to input | Multiply quantity by price | 000.02 |
