@@ -1,5 +1,8 @@
 # 000.02 — Understanding software, data and automation
-Prerequisite: 000.01 (problem, solution, software, evidence). New terms: data, input, processing, output, storage, instruction, rule, program, automation, request, response. Time: ~35 min. Example IDs: EX-SHOP-01, EX-REST-01.
+Prerequisite: 000.01 (problem, solution, software, evidence). New terms: hardware, data, input, processing, output, storage, instruction, rule, program, automation, request, response. Time: ~35 min. Example IDs: EX-SHOP-01, EX-REST-01.
+
+## Hardware and software
+Hardware is the physical equipment of a computing system, such as a phone, keyboard or screen. Software is the set of programs and associated data that enable the equipment to carry out tasks. A calculator app is software; the phone on which it runs is hardware. Step 001 will explain these in detail.
 
 ## Start with a familiar shop
 A customer buys two cups of tea. Each costs 100 PKR. A person can calculate the total: 2 × 100 = 200 PKR. A calculator can do the same thing. It needs information and an instruction.
