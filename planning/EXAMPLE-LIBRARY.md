@@ -1,6 +1,9 @@
 # Recurring examples and vocabulary register
 Draft 0.1 — 2026-12-16. Examples are fictional and illustrative, not production project commitments.
 
+## Canonical opening example — revision 0.3
+EX-REST-01 / EX-SHOP-01 use one shared fictional tea stall throughout Steps 00–06. Tea (TEA-01) costs 100 PKR and has five cups recorded; coffee (COF-01) costs 150 PKR and has zero cups recorded; juice is absent. The record is not proof of current physical stock. A calculated subtotal does not check availability, reserve stock or place an order. A read-only lookup cannot change prices. Reuse these values consistently in examples, assessments and future code unless a clearly labeled exercise changes a local copy. [Opening learning path](../start-here/README.md).
+
 ## Anchor examples
 | ID | Setting | First use | Later use |
 |---|---|---|---|
