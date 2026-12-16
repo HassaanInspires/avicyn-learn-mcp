@@ -3,7 +3,7 @@
 **Goal:** identify a problem, describe a possible solution and explain how to check it.
 
 ## Let us start with one question
-Imagine you are outside a small tea stall. Before walking there, you want to know how much one cup costs. You ask the person working there. They look at their menu and tell you: 100 Pakistani rupees (PKR).
+Imagine you are standing at a small tea stall. Before buying anything, you want to know how much one cup costs. You ask the person working there. They look at their menu and tell you: 100 Pakistani rupees (PKR).
 
 Now imagine you need to ask the same question from home. Could you use a phone? Could a simple app show you the answer? Could an AI assistant help? We will learn the pieces slowly, not build the complete system today.
 
