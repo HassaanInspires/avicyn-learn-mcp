@@ -4,7 +4,10 @@
 ## Dependency rule
 A topic can be previewed before its prerequisites, but must be labeled as a preview and cannot be assessed or required for a hands-on task until the prerequisites are taught. A step is a learning cluster, not a class. Break a cluster into micro-lessons as needed. Each micro-lesson lists vocabulary, source, example ID, prerequisite IDs, demonstration, recall and transfer task. Introduce English terminology naturally; teach in Urdu with English technical terms.
 
-## Proposed learning sequence
+## Current opening path (revision 0.3)
+The student sequence now uses two digits: [Start Here](../start-here/README.md), Step 00 welcome, 01 computers/software, 02 data/automation, 03 AI, 04 agents/workers, 05 software connections/MCP, 06 stack preview. Full web literacy and setup follow. Earlier cluster identifiers below are preserved for planning only and must not be used as student-facing step numbers. [Revision record](REVISION-0.3.md).
+
+## Earlier proposed learning sequence
 | Cluster | Ordered concepts | Evidence of understanding |
 |---|---|---|
 | 000: orientation and field | everyday problems → software and automation (intuitive) → model and chatbot → assistant and agent → tools and integration (preview) → MCP (preview) → career roles, limits and learning journey | Explain an ordinary automation and one AI use case; distinguish them without technical syntax |
@@ -19,20 +22,20 @@ A topic can be previewed before its prerequisites, but must be labeled as a prev
 This is illustrative. Later steps may split or reorder after review. Larger products remain deferred; incremental small demos are not optional capstones.
 
 ## Worked thread EX-REST-01: from asking for tea to an API and MCP
-All data fictional. Do not show the complete technical chain as required work in Step 000.
+All data fictional. Do not show the complete technical chain as required work during the opening Steps 00–06.
 1. Everyday context: customer asks for tea; restaurant checks menu and availability; gives an answer. Learner identifies request and response.
-2. Data: write a menu entry with name Tea, price 100 PKR, available yes. Distinguish number, text and true/false when programming begins.
+2. Data: write a menu entry with name Tea, price 100 PKR, five cups recorded; coffee costs 150 PKR with zero cups recorded; juice is absent. Distinguish number, text and true/false when programming begins.
 3. JSON: JavaScript Object Notation is a text format for exchanging structured data. Teach curly braces as object boundaries, quoted property names, colon between key and value, comma between fields, quoted strings, unquoted numbers and lowercase booleans, arrays and null. JSON is not JavaScript code or a database. Comments, trailing commas and unquoted property names are not valid standard JSON.
    
-   Example: `{"itemId":"TEA-01","name":"Tea","price":100,"currency":"PKR","available":true}`
+   Example: `{"itemId":"TEA-01","name":"Tea","price":100,"currency":"PKR","stock":5,"available":true}`
    
    Ask learner to change the price and identify why missing quotes around a property name are invalid. Reference [RFC 8259](https://www.rfc-editor.org/rfc/rfc8259).
 4. HTTP: Hypertext Transfer Protocol, a protocol for exchanging request and response messages. Explain HTTP vs HTTPS (TLS-protected communication), method, target, headers and optional content. Read examples first. Reference [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) and [MDN HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP).
 5. Methods: GET requests a representation of a resource and is defined as safe (does not request a state change); POST asks the target resource to process submitted content, often creating something but not exclusively. PUT generally replaces a target representation, PATCH makes partial modifications, DELETE requests removal of a resource association. Introduce GET/POST first, others when needed. Safe/idempotent semantics are API design obligations, not guaranteed by arbitrary server code. HEAD and OPTIONS later when relevant. Reference RFC 9110 and [RFC 5789](https://www.rfc-editor.org/rfc/rfc5789).
 6. Endpoint: explain the URL `https://example.com/api/menu` (example domain, not a live lab), scheme, hostname and path. An API endpoint is an addressable interface operation, commonly described by an HTTP method and path. A simplified `GET /api/menu` is not a complete HTTP wire message. Show a method/path and separately demonstrate headers/status when students are ready. API is not synonymous with HTTP; an API can be local.
 7. Server behavior: a handler receives the GET request, reads menu data from a fixture or later a database, formats a JSON response with Content-Type application/json and status 200. For a missing item, design a 404 response; for malformed input, a 400 response. Explain other codes when they occur. A 200 response is not proof that returned data is accurate.
-8. Database: introduce storage separately. A fictional menu table has item_id, name, price, currency, available. Show `SELECT name, price FROM menu_items WHERE item_id = 'TEA-01';` only after SQL basics; in real applications use parameterized queries. GET is not SELECT: GET is a protocol method, SELECT a SQL statement, and an endpoint might not use a database at all. POST is not necessarily INSERT.
-9. Write demo later: `POST /api/orders` with fictional order body, validated quantity and item ID. Explain server checks, authorization, storage and response (201 if a resource was created). Keep write practice isolated; test invalid quantity, missing item and denied operation; no real ordering or payments.
+8. Database: introduce storage separately. A fictional menu table has item_id, name, price, currency, stock. Show `SELECT name, price FROM menu_items WHERE item_id = 'TEA-01';` only after SQL basics; in real applications use parameterized queries. GET is not SELECT: GET is a protocol method, SELECT a SQL statement, and an endpoint might not use a database at all. POST is not necessarily INSERT.
+9. Write demo later: `POST /api/orders` with fictional order body, validated quantity and item ID, and a stock check before any confirmed write. Explain server checks, authorization, storage and response (201 if a resource was created). Keep write practice isolated; test invalid quantity, missing item and denied operation; no real ordering or payments.
 10. MCP later: an AI host can discover a read-only `search_menu` tool on an MCP server; that tool may call the same existing API or access storage via approved application code. Show tool description, input schema, call, returned data and model's response. MCP does not itself provide a model or a database. Test with Inspector and one eligible client; client support and protocol versions checked at lesson time.
 11. Transfer exercise: give a fictional library catalog and ask learners to design a read-only book lookup, explain the method, JSON data, possible errors and whether storage is needed. Learner can use AI after explaining the intended behavior.
 
