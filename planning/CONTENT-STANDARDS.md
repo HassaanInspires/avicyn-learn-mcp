@@ -40,3 +40,7 @@ For a technical demonstration, trace the entire relevant chain (user action → 
 Use teach-back: explain in one's own words, draw or trace the mechanism, predict output, modify an example, diagnose a deliberately simple error and apply it to an unfamiliar domain. Require evidence proportionate to the lesson, not mastery of every advanced detail on first exposure. Track misconceptions and adapt the pace. Peer teaching is a learning exercise, not certification as an instructor.
 
 See [foundation dependency map](FOUNDATION-DEPENDENCIES.md) for an illustrative sequence. Add a dependency review to every lesson acceptance gate.
+
+
+## Revision 0.3: readability and purposeful visuals
+Use an unnumbered Start Here, then two-digit student-facing steps. Introduce an everyday question before formal vocabulary. Maintain one canonical anchor scenario across related steps; use other examples for transfer only when they add value. For visual assets, state the learning question, label arrows and components, supply a text equivalent, and avoid decorative diagrams. Interactive assets must have a paper alternative, clear instructions, keyboard-accessible controls, predictable reset, safe fictional inputs, and an explicit simulation label where appropriate. Test actual browser behavior, normal and invalid inputs, and mobile layout before claiming success. Do not claim GitHub renders executable HTML in Markdown. See [revision 0.3](REVISION-0.3.md).
