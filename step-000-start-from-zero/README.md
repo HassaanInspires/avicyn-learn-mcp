@@ -1,3 +1,7 @@
+# Historical draft — Step 000 (superseded)
+
+> This is the previous v0.1 draft, retained for comparison only. Use the revised [Start Here](../start-here/README.md) and Steps 00–06 instead. The old numbering, examples and sequence are not the current student path.
+
 # Step 000 — Start from Absolute Zero
 **MCP for Everyone — From Zero to Builder | AVICYN Learn**  
 Version 0.1 · 16 December 2026 · Draft for instructor review; not yet piloted or approved.
